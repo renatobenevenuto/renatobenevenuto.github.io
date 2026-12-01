@@ -361,34 +361,74 @@
             <h2 class="section-title">Dashboards Interativos</h2>
             <p style="text-align: center; color: #777; margin-bottom: 40px;">Explore abaixo meus projetos de análise de dados e modelos preditivos integrados.</p>
 
+            <!-- DASHBOARD 1: DETECÇÃO DE FRAUDES BANCÁRIAS -->
             <h3 id="dashboard-fraudes" class="section-title" style="scroll-margin-top: 90px;">Detecção de Fraudes Bancárias (Simulador de Threshold)</h3>
             <p style="text-align: center; color: #777;">Simule o ponto de corte (threshold) do modelo para equilibrar perdas financeiras por fraude e atrito com clientes legítimos.</p>
             <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); margin-bottom: 50px;">
-                <iframe title="Dashboard Detecção de Fraudes" src="https://app.powerbi.com/view?r=eyJrIjoiMDllYWJlN2YtMmIxYy00MTQzLTgxNjQtNmZiMmZkOTA4ODZiIiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9&pageName=3e2b2fa5c681c619786a" frameborder="0" allowFullScreen="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+                <iframe
+                    id="pbi-fraudes"
+                    name="pbi-fraudes"
+                    title="Dashboard Detecção de Fraudes"
+                    loading="lazy"
+                    src="https://app.powerbi.com/view?r=eyJrIjoiMDllYWJlN2YtMmIxYy00MTQzLTgxNjQtNmZiMmZkOTA4ODZiIiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9&pageName=3e2b2fa5c681c619786a"
+                    frameborder="0"
+                    allowFullScreen="true"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                </iframe>
             </div>
 
             <hr style="border: 0; border-top: 1px solid #444444; margin: 40px 0;">
 
-            <h3 class="section-title">Predição de Estireno</h3>
+            <!-- DASHBOARD 2: PREDIÇÃO DE ESTIRENO -->
+            <h3 id="dashboard-estireno" class="section-title" style="scroll-margin-top: 90px;">Predição de Estireno</h3>
             <p style="text-align: center; color: #777;">Análise de mercado e projeção de preços baseada em regressores externos.</p>
             <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); margin-bottom: 50px;">
-                <iframe title="Predição de estireno" src="https://app.powerbi.com/view?r=eyJrIjoiNGJkZDE4MmItYzE2OC00MGU4LTliNzgtODljZWYyNmIxOWI0IiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9" frameborder="0" allowFullScreen="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+                <iframe
+                    id="pbi-estireno"
+                    name="pbi-estireno"
+                    title="Predição de estireno"
+                    loading="lazy"
+                    src="https://app.powerbi.com/view?r=eyJrIjoiNGJkZDE4MmItYzE2OC00MGU4LTliNzgtODljZWYyNmIxOWI0IiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9"
+                    frameborder="0"
+                    allowFullScreen="true"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                </iframe>
             </div>
 
             <hr style="border: 0; border-top: 1px solid #444444; margin: 40px 0;">
 
-            <h3 class="section-title">Predição de Desempenho Escolar</h3>
+            <!-- DASHBOARD 3: PREDIÇÃO DE DESEMPENHO ESCOLAR -->
+            <h3 id="dashboard-escolar" class="section-title" style="scroll-margin-top: 90px;">Predição de Desempenho Escolar</h3>
             <p style="text-align: center; color: #777;">Explore as métricas preditivas e utilize o simulador What-if.</p>
             <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); margin-bottom: 50px;">
-                <iframe title="student performance factors adaptado" src="https://app.powerbi.com/view?r=eyJrIjoiNGM1ZGUwOGUtYmI3Yi00NjE4LWJiOGUtZmUxZjA1ZWVhZjJjIiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9&pageName=90c18d4c89f22182958c" frameborder="0" allowFullScreen="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+                <iframe
+                    id="pbi-escolar"
+                    name="pbi-escolar"
+                    title="Predição de Desempenho Escolar"
+                    loading="lazy"
+                    src="https://app.powerbi.com/view?r=eyJrIjoiNGM1ZGUwOGUtYmI3Yi00NjE4LWJiOGUtZmUxZjA1ZWVhZjJjIiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9&pageName=90c18d4c89f22182958c"
+                    frameborder="0"
+                    allowFullScreen="true"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                </iframe>
             </div>
 
             <hr style="border: 0; border-top: 1px solid #444444; margin: 40px 0;">
 
-            <h3 class="section-title">Dashboard Interativo Geral</h3>
+            <!-- DASHBOARD 4: DASHBOARD INTERATIVO GERAL -->
+            <h3 id="dashboard-geral" class="section-title" style="scroll-margin-top: 90px;">Dashboard Interativo Geral</h3>
             <p style="text-align: center; color: #777;">Navegue pelo dashboard abaixo para analisar os dados preparados com Power BI.</p>
             <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
-                <iframe title="Dashboard BI" src="https://app.powerbi.com/view?r=eyJrIjoiZTEzOTRlMmUtMzUxNC00ZGM5LWI4OTAtZjVlNDA1MDUzYjc0IiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9" frameborder="0" allowFullScreen="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+                <iframe
+                    id="pbi-geral"
+                    name="pbi-geral"
+                    title="Dashboard Interativo Geral"
+                    loading="lazy"
+                    src="https://app.powerbi.com/view?r=eyJrIjoiZTEzOTRlMmUtMzUxNC00ZGM5LWI4OTAtZjVlNDA1MDUzYjc0IiwidCI6IjkxZTdhZTIzLTdkOGYtNGYwNC1hZDZhLWNkYTgzNTEyZDY1OSJ9"
+                    frameborder="0"
+                    allowFullScreen="true"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                </iframe>
             </div>
         </section>
 
